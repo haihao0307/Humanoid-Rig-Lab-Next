@@ -1,0 +1,91 @@
+name: Human Core V5 Procedural Deform Browser QA
+
+on:
+  push:
+    branches:
+      - feature/human-core-v5-procedural-deform-browser-unblock
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-contract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Install pinned dependencies
+        run: npm ci
+
+      - name: Install pinned Playwright Chromium
+        run: npx playwright install chromium --with-deps
+
+      - name: Run full file and data validation
+        shell: bash
+        run: |
+          mkdir -p artifacts/logs/procedural-deform-browser-qa
+          set +e
+          set -o pipefail
+          npm test 2>&1 | tee artifacts/logs/procedural-deform-browser-qa/npm-test.log
+          test_status=${PIPESTATUS[0]}
+          if [ "$test_status" -ne 0 ]; then
+            if grep -qE 'AssertionError|ERR_ASSERTION|ReferenceError|TypeError|SyntaxError' artifacts/logs/procedural-deform-browser-qa/npm-test.log; then
+              failure_excerpt=$(grep -n -B 8 -A 18 -E 'AssertionError|ERR_ASSERTION|ReferenceError|TypeError|SyntaxError' artifacts/logs/procedural-deform-browser-qa/npm-test.log | tail -n 80)
+            else
+              failure_excerpt=$(tail -n 40 artifacts/logs/procedural-deform-browser-qa/npm-test.log)
+            fi
+            failure_excerpt=${failure_excerpt//'%'/'%25'}
+            failure_excerpt=${failure_excerpt//$'\r'/'%0D'}
+            failure_excerpt=${failure_excerpt//$'\n'/'%0A'}
+            echo "::error file=package.json,line=1,title=npm test failure::$failure_excerpt"
+          fi
+          exit "$test_status"
+
+      - name: Run forced WebGL2 browser contract
+        shell: bash
+        run: |
+          set +e
+          set -o pipefail
+          npm run test:human-core-v5-procedural-deform-browser -- --backend webgl2 --headless --browser-channel chromium 2>&1 | tee artifacts/logs/procedural-deform-browser-qa/webgl2-runner.log
+          browser_status=${PIPESTATUS[0]}
+          if [ "$browser_status" -ne 0 ]; then
+            failure_excerpt=$(grep 'BROWSER_QA_FAILURE_SUMMARY' artifacts/logs/procedural-deform-browser-qa/webgl2-runner.log | tail -n 1)
+            if [ -z "$failure_excerpt" ]; then
+              failure_excerpt=$(tail -n 20 artifacts/logs/procedural-deform-browser-qa/webgl2-runner.log)
+            fi
+            failure_excerpt=${failure_excerpt//'%'/'%25'}
+            failure_excerpt=${failure_excerpt//$'\r'/'%0D'}
+            failure_excerpt=${failure_excerpt//$'\n'/'%0A'}
+            echo "::error file=human-core-v5-procedural-deform.html,line=1,title=WebGL2 browser contract failure::$failure_excerpt"
+          fi
+          exit "$browser_status"
+
+      - name: Attempt and classify CI WebGPU
+        continue-on-error: true
+        run: npm run test:human-core-v5-procedural-deform-browser -- --backend webgpu --headless --browser-channel chromium --continue-on-webgpu-failure
+
+      - name: Verify browser evidence integrity
+        run: npm run test:human-core-v5-procedural-deform-qa
+
+      - name: Upload browser QA evidence and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: human-core-v5-procedural-deform-browser-qa-${{ github.sha }}
+          path: |
+            artifacts/qa/human-core-v5-procedural-deform/
+            artifacts/logs/procedural-deform-browser-qa/
+          if-no-files-found: warn
+          retention-days: 30
