@@ -1,0 +1,738 @@
+{
+  "schema": "humanoid_rig/hrl_bone_binary_manifest@1.0",
+  "schemaVersion": 1,
+  "type": "HrlBoneBinaryManifest",
+  "format": "HRL Bone Binary Geometry V1",
+  "magic": "HRLBONE1",
+  "byteOrder": "little-endian",
+  "coordinateSystem": {
+    "handedness": "right-handed",
+    "upAxis": "+Y",
+    "forwardAxis": "+Z",
+    "rightAxis": "+X",
+    "unit": "meter"
+  },
+  "generatorVersion": "anatomical-skeleton-s1@1.2.0",
+  "variantId": "left_right_asymmetry_02",
+  "skeletalDnaRevision": 4,
+  "skeletalDnaHash": "f35633266ec3e5c5aff017428cbb3b138e4ae16b4b914548f4fbae976b261c22",
+  "anatomicalProfileHash": "600491e23bd14295f2b33af580edcf8ad15ec17a3ac562bcf5c63fcec48795b8",
+  "binaryPath": "compiled/asymmetry-02.hrlbone",
+  "byteLength": 1216424,
+  "sha256": "9a55f7d3f862d95a7f15558b3c404519e0acec4b035a0b52dee0d533f0445809",
+  "contentChecksum": "7c82c3cb8e644145bd56497323bd204136d0776936a464d5a75631aca3931d39",
+  "primitiveGroups": [
+    {
+      "groupId": "core-skeleton-lines",
+      "primitive": "LINES",
+      "indexOffset": 0,
+      "indexCount": 48,
+      "semanticGroupId": 1,
+      "lod": null,
+      "side": "center",
+      "boneId": null
+    },
+    {
+      "groupId": "joint-centers",
+      "primitive": "POINTS",
+      "indexOffset": 48,
+      "indexCount": 25,
+      "semanticGroupId": 2,
+      "lod": null,
+      "side": "center",
+      "boneId": null
+    },
+    {
+      "groupId": "left-femur-lod0",
+      "primitive": "TRIANGLES",
+      "indexOffset": 73,
+      "indexCount": 48768,
+      "semanticGroupId": 10,
+      "lod": 0,
+      "side": "left",
+      "boneId": "left_femur"
+    },
+    {
+      "groupId": "left-femur-lod1",
+      "primitive": "TRIANGLES",
+      "indexOffset": 48841,
+      "indexCount": 12096,
+      "semanticGroupId": 10,
+      "lod": 1,
+      "side": "left",
+      "boneId": "left_femur"
+    },
+    {
+      "groupId": "left-femur-lod2",
+      "primitive": "TRIANGLES",
+      "indexOffset": 60937,
+      "indexCount": 9072,
+      "semanticGroupId": 10,
+      "lod": 2,
+      "side": "left",
+      "boneId": "left_femur"
+    },
+    {
+      "groupId": "right-femur-lod0",
+      "primitive": "TRIANGLES",
+      "indexOffset": 70009,
+      "indexCount": 48768,
+      "semanticGroupId": 11,
+      "lod": 0,
+      "side": "right",
+      "boneId": "right_femur"
+    },
+    {
+      "groupId": "right-femur-lod1",
+      "primitive": "TRIANGLES",
+      "indexOffset": 118777,
+      "indexCount": 12096,
+      "semanticGroupId": 11,
+      "lod": 1,
+      "side": "right",
+      "boneId": "right_femur"
+    },
+    {
+      "groupId": "right-femur-lod2",
+      "primitive": "TRIANGLES",
+      "indexOffset": 130873,
+      "indexCount": 9072,
+      "semanticGroupId": 11,
+      "lod": 2,
+      "side": "right",
+      "boneId": "right_femur"
+    }
+  ],
+  "semanticGroups": [
+    {
+      "semanticGroupId": 1,
+      "semanticId": "core_skeleton_lines"
+    },
+    {
+      "semanticGroupId": 2,
+      "semanticId": "joint_centers"
+    },
+    {
+      "semanticGroupId": 10,
+      "semanticId": "left_femur"
+    },
+    {
+      "semanticGroupId": 11,
+      "semanticId": "right_femur"
+    }
+  ],
+  "jointMarkers": [
+    {
+      "id": "pelvis",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        0.9649999737739563,
+        0
+      ]
+    },
+    {
+      "id": "spine_low",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.0670000314712524,
+        0
+      ]
+    },
+    {
+      "id": "spine_mid",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.204699993133545,
+        0
+      ]
+    },
+    {
+      "id": "spine_high",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.3423999547958374,
+        0
+      ]
+    },
+    {
+      "id": "chest",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.475000023841858,
+        0
+      ]
+    },
+    {
+      "id": "neck",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.5800000429153442,
+        0
+      ]
+    },
+    {
+      "id": "head",
+      "semanticGroupId": 2,
+      "position": [
+        0,
+        1.725000023841858,
+        0
+      ]
+    },
+    {
+      "id": "left_clavicle",
+      "semanticGroupId": 2,
+      "position": [
+        -0.1143999993801117,
+        1.4600000381469727,
+        0
+      ]
+    },
+    {
+      "id": "left_shoulder",
+      "semanticGroupId": 2,
+      "position": [
+        -0.2199999988079071,
+        1.4500000476837158,
+        0
+      ]
+    },
+    {
+      "id": "left_elbow",
+      "semanticGroupId": 2,
+      "position": [
+        -0.5099999904632568,
+        1.440000057220459,
+        0
+      ]
+    },
+    {
+      "id": "left_wrist",
+      "semanticGroupId": 2,
+      "position": [
+        -0.7599999904632568,
+        1.434999942779541,
+        0
+      ]
+    },
+    {
+      "id": "left_hand",
+      "semanticGroupId": 2,
+      "position": [
+        -0.9399999976158142,
+        1.434999942779541,
+        0.009999999776482582
+      ]
+    },
+    {
+      "id": "left_hip",
+      "semanticGroupId": 2,
+      "position": [
+        -0.10499999672174454,
+        0.9649999737739563,
+        0
+      ]
+    },
+    {
+      "id": "left_knee",
+      "semanticGroupId": 2,
+      "position": [
+        -0.10499999672174454,
+        0.5341399908065796,
+        0
+      ]
+    },
+    {
+      "id": "left_ankle",
+      "semanticGroupId": 2,
+      "position": [
+        -0.10499999672174454,
+        0.12414000183343887,
+        0
+      ]
+    },
+    {
+      "id": "left_foot",
+      "semanticGroupId": 2,
+      "position": [
+        -0.10499999672174454,
+        0.08913999795913696,
+        0.2549999952316284
+      ]
+    },
+    {
+      "id": "right_clavicle",
+      "semanticGroupId": 2,
+      "position": [
+        0.1143999993801117,
+        1.4600000381469727,
+        0
+      ]
+    },
+    {
+      "id": "right_shoulder",
+      "semanticGroupId": 2,
+      "position": [
+        0.2199999988079071,
+        1.4500000476837158,
+        0
+      ]
+    },
+    {
+      "id": "right_elbow",
+      "semanticGroupId": 2,
+      "position": [
+        0.5099999904632568,
+        1.440000057220459,
+        0
+      ]
+    },
+    {
+      "id": "right_wrist",
+      "semanticGroupId": 2,
+      "position": [
+        0.7599999904632568,
+        1.434999942779541,
+        0
+      ]
+    },
+    {
+      "id": "right_hand",
+      "semanticGroupId": 2,
+      "position": [
+        0.9399999976158142,
+        1.434999942779541,
+        0.009999999776482582
+      ]
+    },
+    {
+      "id": "right_hip",
+      "semanticGroupId": 2,
+      "position": [
+        0.10499999672174454,
+        0.9649999737739563,
+        0
+      ]
+    },
+    {
+      "id": "right_knee",
+      "semanticGroupId": 2,
+      "position": [
+        0.10499999672174454,
+        0.535860002040863,
+        0
+      ]
+    },
+    {
+      "id": "right_ankle",
+      "semanticGroupId": 2,
+      "position": [
+        0.10499999672174454,
+        0.12586000561714172,
+        0
+      ]
+    },
+    {
+      "id": "right_foot",
+      "semanticGroupId": 2,
+      "position": [
+        0.10499999672174454,
+        0.09086000174283981,
+        0.2549999952316284
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "left_femur_head_center",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10499999672174454,
+        0.9649999737739563,
+        0
+      ],
+      "classification": "joint_center_candidate"
+    },
+    {
+      "id": "left_femur_neck_center",
+      "semanticGroupId": 10,
+      "position": [
+        -0.1289575695991516,
+        0.9445794224739075,
+        -0.00474372785538435
+      ],
+      "classification": "axis_candidate"
+    },
+    {
+      "id": "left_femur_greater_trochanter",
+      "semanticGroupId": 10,
+      "position": [
+        -0.1540207862854004,
+        0.9016871452331543,
+        0.007781416643410921
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_lesser_trochanter",
+      "semanticGroupId": 10,
+      "position": [
+        -0.08580869436264038,
+        0.8898391127586365,
+        -0.007127845194190741
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_medial_condyle",
+      "semanticGroupId": 10,
+      "position": [
+        -0.06765101850032806,
+        0.5293404459953308,
+        0.0019700343254953623
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "left_femur_lateral_condyle",
+      "semanticGroupId": 10,
+      "position": [
+        -0.1414039433002472,
+        0.5300202369689941,
+        0.0019700343254953623
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "left_femur_intercondylar_notch",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10469841212034225,
+        0.5405055284500122,
+        -0.017643731087446213
+      ],
+      "classification": "derived_internal_point"
+    },
+    {
+      "id": "left_femur_greater_trochanter_tip",
+      "semanticGroupId": 10,
+      "position": [
+        -0.16300441324710846,
+        0.917707622051239,
+        0.0010925098322331905
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "left_femur_trochanteric_fossa",
+      "semanticGroupId": 10,
+      "position": [
+        -0.11991289258003235,
+        0.9016871452331543,
+        -0.007448787800967693
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_linea_aspera",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10137630254030228,
+        0.7483302354812622,
+        0.008377454243600368
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "left_femur_medial_epicondyle",
+      "semanticGroupId": 10,
+      "position": [
+        -0.06479555368423462,
+        0.5594905018806458,
+        0.005321651231497526
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_lateral_epicondyle",
+      "semanticGroupId": 10,
+      "position": [
+        -0.14287050068378448,
+        0.5594905018806458,
+        0.005321651231497526
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_adductor_tubercle",
+      "semanticGroupId": 10,
+      "position": [
+        -0.08093012124300003,
+        0.5676308274269104,
+        -0.005237727891653776
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_intercondylar_fossa",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10469841212034225,
+        0.5405055284500122,
+        -0.017643731087446213
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "left_femur_patellar_surface",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10443158447742462,
+        0.5463238954544067,
+        0.029894540086388588
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_medial_trochlear_ridge",
+      "semanticGroupId": 10,
+      "position": [
+        -0.08996332436800003,
+        0.5463196039199829,
+        0.03387773782014847
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_lateral_trochlear_ridge",
+      "semanticGroupId": 10,
+      "position": [
+        -0.1194172352552414,
+        0.5463208556175232,
+        0.035126831382513046
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "left_femur_patellar_groove",
+      "semanticGroupId": 10,
+      "position": [
+        -0.10443158447742462,
+        0.5463238954544067,
+        0.029894540086388588
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_head_center",
+      "semanticGroupId": 11,
+      "position": [
+        0.10499999672174454,
+        0.9649999737739563,
+        0
+      ],
+      "classification": "joint_center_candidate"
+    },
+    {
+      "id": "right_femur_neck_center",
+      "semanticGroupId": 11,
+      "position": [
+        0.12899009883403778,
+        0.9445794224739075,
+        -0.004576358012855053
+      ],
+      "classification": "axis_candidate"
+    },
+    {
+      "id": "right_femur_greater_trochanter",
+      "semanticGroupId": 11,
+      "position": [
+        0.15403412282466888,
+        0.9019064903259277,
+        0.007850008085370064
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_lesser_trochanter",
+      "semanticGroupId": 11,
+      "position": [
+        0.08581094443798065,
+        0.8901335597038269,
+        -0.007116315420717001
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_medial_condyle",
+      "semanticGroupId": 11,
+      "position": [
+        0.06765101850032806,
+        0.5310183167457581,
+        0.0019700343254953623
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_lateral_condyle",
+      "semanticGroupId": 11,
+      "position": [
+        0.1414039433002472,
+        0.5316981077194214,
+        0.0019700343254953623
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_intercondylar_notch",
+      "semanticGroupId": 11,
+      "position": [
+        0.10469841212034225,
+        0.5421833992004395,
+        -0.017643731087446213
+      ],
+      "classification": "derived_internal_point"
+    },
+    {
+      "id": "right_femur_greater_trochanter_tip",
+      "semanticGroupId": 11,
+      "position": [
+        0.16303274035453796,
+        0.9178254008293152,
+        0.0012382585555315018
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_trochanteric_fossa",
+      "semanticGroupId": 11,
+      "position": [
+        0.11992622911930084,
+        0.9019064903259277,
+        -0.007380196359008551
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_linea_aspera",
+      "semanticGroupId": 11,
+      "position": [
+        0.10137630999088287,
+        0.7491952180862427,
+        0.008377454243600368
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_medial_epicondyle",
+      "semanticGroupId": 11,
+      "position": [
+        0.06479555368423462,
+        0.561096727848053,
+        0.005321651231497526
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_lateral_epicondyle",
+      "semanticGroupId": 11,
+      "position": [
+        0.14287050068378448,
+        0.561096727848053,
+        0.005321651231497526
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_adductor_tubercle",
+      "semanticGroupId": 11,
+      "position": [
+        0.08093012124300003,
+        0.5692157745361328,
+        -0.005237727891653776
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_intercondylar_fossa",
+      "semanticGroupId": 11,
+      "position": [
+        0.10469841212034225,
+        0.5421833992004395,
+        -0.017643731087446213
+      ],
+      "classification": "lod_review_landmark"
+    },
+    {
+      "id": "right_femur_patellar_surface",
+      "semanticGroupId": 11,
+      "position": [
+        0.10443158447742462,
+        0.5479645133018494,
+        0.029894540086388588
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_medial_trochlear_ridge",
+      "semanticGroupId": 11,
+      "position": [
+        0.08996332436800003,
+        0.5479602217674255,
+        0.03387773782014847
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_lateral_trochlear_ridge",
+      "semanticGroupId": 11,
+      "position": [
+        0.1194172352552414,
+        0.5479614734649658,
+        0.035126831382513046
+      ],
+      "classification": "surface_anatomical_landmark"
+    },
+    {
+      "id": "right_femur_patellar_groove",
+      "semanticGroupId": 11,
+      "position": [
+        0.10443158447742462,
+        0.5479645133018494,
+        0.029894540086388588
+      ],
+      "classification": "lod_review_landmark"
+    }
+  ],
+  "aabb": {
+    "minimum": [
+      -0.9399999976158142,
+      0.08913999795913696,
+      -0.030574457719922066
+    ],
+    "maximum": [
+      0.9399999976158142,
+      1.725000023841858,
+      0.2549999952316284
+    ]
+  },
+  "deterministicInputs": {
+    "seed": 7312026,
+    "precision": "float32-deterministic",
+    "generatorVersion": "anatomical-skeleton-s1@1.2.0",
+    "skeletalDnaHash": "f35633266ec3e5c5aff017428cbb3b138e4ae16b4b914548f4fbae976b261c22"
+  },
+  "policy": {
+    "proceduralGenerationOnly": true,
+    "externalGeometrySourceCount": 0,
+    "loadedExternalHumanModelCount": 0,
+    "generatedGlbCount": 0,
+    "runtimeBoneScaleCount": 0
+  }
+}
