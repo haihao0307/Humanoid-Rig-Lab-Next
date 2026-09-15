@@ -1,0 +1,157 @@
+name: Photo Fit R1 Runtime Closure
+
+on:
+  push:
+    branches:
+      - feature/photo-driven-npc-fit-r1-complete-base
+      - feature/photo-fit-r1-2-stylized-sample-001
+    paths:
+      - "photo-fit/**"
+      - "photo-fit-test.html"
+      - "photo-fit-runtime-qa.html"
+      - "photo-fit-sample-001.html"
+      - "photo-fit-sample-001-generated.html"
+      - "photo-fit-sample-001-qa.html"
+      - "schemas/photo-fit-profile.schema.json"
+      - "tools/check-photo-fit.mjs"
+      - "tools/check-photo-fit-sample-001.mjs"
+      - "tools/check-packed-entrypoint.mjs"
+      - "tools/run-photo-fit-browser-qa.mjs"
+      - "tools/run-photo-fit-sample-001-browser-qa.mjs"
+      - "reconstruction/shape-contract.mjs"
+      - "body/CharacterShape.js"
+      - "body/CharacterPresets.js"
+      - "body/FaceControls.js"
+      - "control/NPCPopulation.js"
+      - ".github/workflows/photo-fit-r1-runtime.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  runtime-closure:
+    if: github.ref == 'refs/heads/feature/photo-driven-npc-fit-r1-complete-base'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - name: Checkout complete-source photo-fit branch
+        uses: actions/checkout@v4
+
+      - name: Use project Node version
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Record toolchain
+        run: |
+          node --version
+          python3 --version
+          google-chrome --version
+
+      - name: Verify uploaded and assembled workbench
+        shell: bash
+        run: |
+          set -euo pipefail
+          node tools/check-packed-entrypoint.mjs
+          cp index.html /tmp/index-uploaded.html
+          trap 'cp /tmp/index-uploaded.html index.html' EXIT
+          node tools/build-pure.mjs
+          node tools/check-pure.mjs
+          cp /tmp/index-uploaded.html index.html
+          trap - EXIT
+          git diff --exit-code -- index.html
+
+      - name: Verify current character contracts
+        run: |
+          node tools/check-character-shape.mjs
+          node tools/check-character-system.mjs
+          node tools/check-face-controls.mjs
+          node tools/check-npc-population.mjs
+
+      - name: Verify photo-fit data layer
+        run: node tools/check-photo-fit.mjs
+
+      - name: Verify fixed public HTTPS entry
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://rawcdn.githack.com/haihao0307/Humanoid-Rig-Lab-Next/${GITHUB_SHA}/photo-fit-test.html"
+          for attempt in $(seq 1 12); do
+            if curl --fail --silent --show-error --location "$url" --output /tmp/photo-fit-public.html; then
+              break
+            fi
+            if [ "$attempt" = 12 ]; then
+              echo "Public fixed preview did not become available: $url" >&2
+              exit 1
+            fi
+            sleep 5
+          done
+          grep -q "照片驱动 NPC 拟合测试板 R1" /tmp/photo-fit-public.html
+          printf '%s\n' "$url" > /tmp/photo-fit-public-url.txt
+
+      - name: Run complete browser transaction
+        run: node tools/run-photo-fit-browser-qa.mjs
+
+      - name: Upload runtime evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: photo-fit-r1-runtime-evidence-${{ github.sha }}
+          path: |
+            artifacts/photo-fit-browser-qa.json
+            artifacts/photo-fit-http.log
+            artifacts/photo-fit-chrome.log
+            /tmp/photo-fit-public-url.txt
+          if-no-files-found: warn
+          retention-days: 30
+
+  stylized-sample-001:
+    if: github.ref == 'refs/heads/feature/photo-fit-r1-2-stylized-sample-001'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - name: Checkout stylized sample branch
+        uses: actions/checkout@v4
+
+      - name: Use project Node version
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Verify sample data and privacy boundary
+        run: node tools/check-photo-fit-sample-001.mjs
+
+      - name: Verify generated sample fixed public HTTPS entry
+        shell: bash
+        run: |
+          set -euo pipefail
+          url="https://rawcdn.githack.com/haihao0307/Humanoid-Rig-Lab-Next/${GITHUB_SHA}/photo-fit-sample-001-generated.html"
+          for attempt in $(seq 1 12); do
+            if curl --fail --silent --show-error --location "$url" --output /tmp/photo-fit-sample-public.html; then
+              break
+            fi
+            if [ "$attempt" = 12 ]; then
+              echo "Public generated sample preview did not become available: $url" >&2
+              exit 1
+            fi
+            sleep 5
+          done
+          grep -q "新建样本 NPC 001" /tmp/photo-fit-sample-public.html
+          printf '%s\n' "$url" > /tmp/photo-fit-sample-public-url.txt
+
+      - name: Run generated stylized sample browser transaction
+        run: node tools/run-photo-fit-sample-001-browser-qa.mjs
+
+      - name: Upload generated stylized sample evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: photo-fit-r1-2-generated-sample-001-evidence-${{ github.sha }}
+          path: |
+            artifacts/photo-fit-sample-001-browser-qa.json
+            artifacts/photo-fit-sample-001-http.log
+            artifacts/photo-fit-sample-001-chrome.log
+            /tmp/photo-fit-sample-public-url.txt
+          if-no-files-found: warn
+          retention-days: 30
