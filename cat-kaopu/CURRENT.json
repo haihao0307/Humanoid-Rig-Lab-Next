@@ -1,0 +1,81 @@
+{
+  "schema": "cat_kaopu/full_handoff_current@1.0",
+  "handoff": "CAT_KAOPU_CURRENT_FULL_HANDOFF_V440_2026-09-15",
+  "date": "2026-09-16",
+  "currentVersion": "V4.44",
+  "currentEntry": "workbench/CAT_KAOPU_CURRENT.html",
+  "repoOverlayEntry": "workbench/CAT_KAOPU_CURRENT.html",
+  "frozenBaselines": {
+    "neutralSurface": "V4.32",
+    "baseSkinWeights": "V4.34 except bounded ear region introduced in V4.40",
+    "camera": "V4.34.1",
+    "locomotionRegression": "V4.36",
+    "postureCorrective": "V4.39",
+    "expressionPayload": "V4.40 CATV440 payload and 34-bone rig unchanged; V4.42 eyelid data preserved as legacy comparison"
+  },
+  "currentLayer": "two continuous annular periorbital carriers with dynamic palpebral apertures and frozen-head outer boundaries",
+  "geometry": {
+    "vertices": 3948,
+    "triangles": 7884,
+    "bones": 34,
+    "maxInfluencesPerVertex": 4,
+    "eyelidVertices": 1476,
+    "eyelidTriangles": 2240,
+    "eyelidPieces": 4,
+    "eyelidGeometryStorage": "runtime-generated outside CATV440",
+    "orbitalTransitionVertices": 1372,
+    "orbitalTransitionTriangles": 2304,
+    "orbitalTransitionPieces": 4,
+    "orbitalTransitionStorage": "runtime-generated outside CATV440 from frozen head samples",
+    "continuousPeriorbitalVertices": 1170,
+    "continuousPeriorbitalTriangles": 2048,
+    "continuousPeriorbitalPieces": 2,
+    "continuousPeriorbitalStorage": "runtime-generated outside CATV440 from frozen head samples"
+  },
+  "runtimeDependencies": {
+    "externalModel": false,
+    "externalTexture": false,
+    "externalAnimation": false
+  },
+  "acceptance": {
+    "surfaceUserAccepted": true,
+    "legacyV442TechnicalCandidate": true,
+    "visualAcceptance": false,
+    "productionReady": false,
+    "userReviewRequired": true
+  },
+  "invalidatedOrNonMainline": {
+    "V4.31": "defective Cat v1.0 carrier; removed from mainline",
+    "V4.33 original HTML": "VAO/render-state corruption; superseded by V4.33.1",
+    "V4.25-V4.30": "isolated forepaw experiment line; not current whole-cat mainline"
+  },
+  "nextProductionGate": [
+    "browser WebGL2 close-up review of open, half-blink and closed continuous apertures from front, three-quarter and side views",
+    "verify inner and outer canthi remain continuous at all blink values",
+    "verify the outer ring returns to the frozen V4.32 head surface without changing the head silhouette",
+    "accept only if the closed state no longer reads as independent horizontal plugs",
+    "do not begin third eyelid, whiskers or silhouette fur before periorbital topology is accepted"
+  ],
+  "github": {
+    "repository": "haihao0307/Humanoid-Rig-Lab-Next",
+    "existingBranch": "codex/cat-kaopu-v444-continuous-periorbital-20260916",
+    "existingBranchHead": null,
+    "recommendedNewBranch": "codex/cat-kaopu-v444-continuous-periorbital-20260916",
+    "recommendedModulePath": "cat-kaopu/",
+    "sourceBranchHead": "1b5396be0b52513fc70f9183d260bccee85a9984",
+    "sourceBranch": "codex/cat-kaopu-v443-orbital-soft-tissue-20260916"
+  },
+  "sourceHandoff": "CAT_KAOPU_CURRENT_FULL_HANDOFF_V440_2026-09-15",
+  "technicalInvariants": {
+    "embeddedPayloadSha256": "518aed4758033b2f3b40e6242976a8bb7779a4d70a9f2dba8461c56ac5cee846",
+    "sourcePayloadSha256": "518aed4758033b2f3b40e6242976a8bb7779a4d70a9f2dba8461c56ac5cee846",
+    "payloadUnchangedFromV440": true,
+    "rigJsonIdenticalToV442": true,
+    "boneCount": 34,
+    "neutralSurfaceChanged": false,
+    "skinWeightsChanged": false,
+    "legacyV442EyelidDataPreserved": true,
+    "defaultV442EyelidDrawDisabled": true,
+    "addedGeometry": "two continuous head-bone-driven annular periorbital carriers outside CATV440"
+  }
+}
