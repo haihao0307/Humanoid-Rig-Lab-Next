@@ -1,0 +1,69 @@
+{
+  "schema": "cat_kaopu/full_handoff_current@1.0",
+  "handoff": "CAT_KAOPU_CURRENT_FULL_HANDOFF_V440_2026-09-15",
+  "date": "2026-09-16",
+  "currentVersion": "V4.42",
+  "currentEntry": "workbench/CAT_KAOPU_CURRENT.html",
+  "repoOverlayEntry": "workbench/CAT_KAOPU_CURRENT.html",
+  "frozenBaselines": {
+    "neutralSurface": "V4.32",
+    "baseSkinWeights": "V4.34 except bounded ear region introduced in V4.40",
+    "camera": "V4.34.1",
+    "locomotionRegression": "V4.36",
+    "postureCorrective": "V4.39",
+    "expressionPayload": "V4.40 CATV440 payload and 34-bone rig unchanged; V4.41 eye/cornea controls inherited"
+  },
+  "currentLayer": "four bounded procedural geometric eyelid shell volumes + deterministic blink + corneal response",
+  "geometry": {
+    "vertices": 3948,
+    "triangles": 7884,
+    "bones": 34,
+    "maxInfluencesPerVertex": 4,
+    "eyelidVertices": 1476,
+    "eyelidTriangles": 2240,
+    "eyelidPieces": 4,
+    "eyelidGeometryStorage": "runtime-generated outside CATV440"
+  },
+  "runtimeDependencies": {
+    "externalModel": false,
+    "externalTexture": false,
+    "externalAnimation": false
+  },
+  "acceptance": {
+    "surfaceUserAccepted": true,
+    "visualAcceptance": false,
+    "productionReady": false,
+    "userReviewRequired": true
+  },
+  "invalidatedOrNonMainline": {
+    "V4.31": "defective Cat v1.0 carrier; removed from mainline",
+    "V4.33 original HTML": "VAO/render-state corruption; superseded by V4.33.1",
+    "V4.25-V4.30": "isolated forepaw experiment line; not current whole-cat mainline"
+  },
+  "nextProductionGate": [
+    "user visual review of open, half-blink and closed eyelids from front, three-quarter and side views",
+    "refine inner and outer canthus curves only if the four shell volumes remain inside the frozen head silhouette",
+    "add bounded third-eyelid study only after primary upper/lower closure is accepted",
+    "bounded ear-root corrective for larger ear poses",
+    "repair V4.39 sit/lie paw and chest-abdomen support before silhouette fur"
+  ],
+  "github": {
+    "repository": "haihao0307/Humanoid-Rig-Lab-Next",
+    "existingBranch": "codex/cat-kaopu-v440-mainline-20260915",
+    "existingBranchHead": null,
+    "recommendedNewBranch": "codex/cat-kaopu-v440-mainline-20260915",
+    "recommendedModulePath": "cat-kaopu/",
+    "sourceBranchHead": "1b5396be0b52513fc70f9183d260bccee85a9984"
+  },
+  "sourceHandoff": "CAT_KAOPU_CURRENT_FULL_HANDOFF_V440_2026-09-15",
+  "technicalInvariants": {
+    "embeddedPayloadSha256": "518aed4758033b2f3b40e6242976a8bb7779a4d70a9f2dba8461c56ac5cee846",
+    "sourcePayloadSha256": "518aed4758033b2f3b40e6242976a8bb7779a4d70a9f2dba8461c56ac5cee846",
+    "payloadUnchangedFromV440": true,
+    "rigJsonIdenticalToV441": true,
+    "boneCount": 34,
+    "neutralSurfaceChanged": false,
+    "skinWeightsChanged": false,
+    "addedGeometry": "four head-bone-driven eyelid shell volumes outside CATV440"
+  }
+}

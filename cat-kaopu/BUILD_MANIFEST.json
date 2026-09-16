@@ -1,0 +1,506 @@
+{
+  "schema": "cat_kaopu/module_build_manifest@1.2",
+  "version": "V4.42",
+  "buildId": "cat-kaopu-v442-geometric-eyelid-20260916",
+  "currentEntry": "workbench/CAT_KAOPU_CURRENT.html",
+  "runtimePayload": "runtime/cat_v440.bin",
+  "frozenBaselines": {
+    "neutralSurface": "V4.32",
+    "baseSkinWeights": "V4.34 except bounded ear region introduced in V4.40",
+    "camera": "V4.34.1",
+    "locomotionRegression": "V4.36",
+    "postureCorrective": "V4.39",
+    "eyeExpression": "V4.41",
+    "binaryPayload": "V4.40 CATV440 unchanged"
+  },
+  "addedGeometry": "four bounded head-bone-driven eyelid shell volumes",
+  "visualAcceptance": false,
+  "productionReady": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 77,
+      "sha256": "4ab060b43caf205e28537190968b0e3c6195b8cb7135cccf6f0b11fa2e59ea64"
+    },
+    {
+      "path": "CURRENT.json",
+      "bytes": 2909,
+      "sha256": "eeae9a4c65931de266d95d59f07ec1527cbef5d69681675af4afd1716f6a0c46"
+    },
+    {
+      "path": "IMPORT_V440.md",
+      "bytes": 1623,
+      "sha256": "652efd1ff901b529412ac52266d34d7df5431c0a007cd28ffcccd6ce1cad24c8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 993,
+      "sha256": "70add5ba24062f8cd146f9335739fe1a14eca20b4ec4d5ef86c2c61667a2c7b8"
+    },
+    {
+      "path": "baselines/v4.39/CAT_KAOPU_V439_REGIONAL_NORMAL_WORKBENCH_2026-09-15.html",
+      "bytes": 411682,
+      "sha256": "a7415e7dc8d6ecdf28acd236e6dd4ad46ca2f1fe23a696684c6659e46eda1a8e"
+    },
+    {
+      "path": "baselines/v4.40/CAT_KAOPU_V440_EYE_EAR_SHORT_FUR_WORKBENCH_2026-09-15.html",
+      "bytes": 489880,
+      "sha256": "44452642d5088d6cec3a12ea69ba1fe8cc5ca6f2d389ec86fb4b38bf8355302d"
+    },
+    {
+      "path": "baselines/v4.41/CAT_KAOPU_V441_EYELID_CORNEA_WORKBENCH_2026-09-15.html",
+      "bytes": 495688,
+      "sha256": "ad34dcc71173ed3d43d9a723ca940ce57d1f29af33f938f922b9d148d2077579"
+    },
+    {
+      "path": "build/v4.41/CAT_KAOPU_V441_EYELID_CORNEA_WORKBENCH_2026-09-15.html",
+      "bytes": 495688,
+      "sha256": "ad34dcc71173ed3d43d9a723ca940ce57d1f29af33f938f922b9d148d2077579"
+    },
+    {
+      "path": "build/v4.42/CAT_KAOPU_V442_GEOMETRIC_EYELID_WORKBENCH_2026-09-16.html",
+      "bytes": 506221,
+      "sha256": "473dffb8fb81090f19a2e064f321d5176afab9fd1257a34e8db77ffc14780c99"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V432_SOURCE_RECEIPT_2026-09-13.json",
+      "bytes": 1089,
+      "sha256": "7a4b2ed9ccca163c381a011d4411d56cb2eb8fe7c509e8dcafb010dbd09d7de3"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V432_WHOLE_BODY_PARAMETER_LIBRARY_2026-09-13.json",
+      "bytes": 3019,
+      "sha256": "a92a922c4db89c3eb6136ea81455032c554bc12e16ccf1de5cbf9ea7fbef9e0b"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V438_V440_RETROSPECTIVE_AUDIT_2026-09-15.md",
+      "bytes": 2330,
+      "sha256": "297d31211518a9ee89157d43e943e66b8d32f47cd74ce3acfbb7a99b232935ad"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V438_V440_RETROSPECTIVE_SCREENSHOT_AUDIT_2026-09-15.jpg",
+      "bytes": 88480,
+      "sha256": "1ebbeb97079ce791c9d72e18118ddab0a94bb7da4f970e33799d857774bdaa14"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V440_EXECUTION_REPORT_2026-09-15.md",
+      "bytes": 2953,
+      "sha256": "c90c9e3b33c52e853fb5636ef80d79cdd7f36c1e48ba2e06e34c6735f9403331"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V440_EYE_EAR_AUDIT_2026-09-15.jpg",
+      "bytes": 89714,
+      "sha256": "42f823695b35090ad2ab9df2cdbf2252a2976307c39f503d97f580293ac9dde7"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V440_POSTURE_REGRESSION_2026-09-15.jpg",
+      "bytes": 34645,
+      "sha256": "2a3537ae2815f4d0b296e42019a2f3b3a6fdf52cc84daeeb0bf4ee720f224fcc"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V440_SELF_REVIEW_2026-09-15.md",
+      "bytes": 2277,
+      "sha256": "37c60f21787da3722f026d40f59905910d2170ff2b449150a7ac658959790098"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V440_SHORT_FUR_AUDIT_2026-09-15.jpg",
+      "bytes": 66642,
+      "sha256": "9394499538b12df3e60c1993fdf8cfaea39dc2219c954b68d9d296dab55ffe7f"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V441_EXECUTION_REPORT_2026-09-15.md",
+      "bytes": 1546,
+      "sha256": "04e79564c87f4eed128991bf0b2de34d9bff14485c0cb80c5fc9b82351b23529"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V441_SELF_REVIEW_2026-09-15.md",
+      "bytes": 1149,
+      "sha256": "2591e33e4b3519227bd5179b592ecbfe3ebc9322500ad0d8f175a00f80ac6e0e"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V442_EXECUTION_REPORT_2026-09-16.md",
+      "bytes": 1491,
+      "sha256": "a65c2e77c567db5d66295ae9e7850bcd3104ffb10b9b3b398b9d6f672f46a279"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V442_SELF_REVIEW_2026-09-16.md",
+      "bytes": 1204,
+      "sha256": "196f0888dc505ebb8373cde70b75b2e9610ce6fdabdf6e851dbaa4946d4b0026"
+    },
+    {
+      "path": "docs/CAT_KAOPU_V442_VISUAL_REVIEW_R1_2026-09-16.md",
+      "bytes": 1585,
+      "sha256": "13fddb3e25c743ff7357bab5e3fa7432189a0b6f3c7c294a214b8691467a92a0"
+    },
+    {
+      "path": "docs/GITHUB_IMPORT_AND_BRANCH.md",
+      "bytes": 1199,
+      "sha256": "b10efd9896a5e3943a9322b71a74eebb5dbfaf38894b665af9051bd2f9b0ff3b"
+    },
+    {
+      "path": "docs/LICENSE_AND_SOURCE_BOUNDARY.md",
+      "bytes": 518,
+      "sha256": "c12af63b992187d4e7f922ad8523d7a14ec9080ff60707ab0f005cdd73b5ab86"
+    },
+    {
+      "path": "docs/NEXT_PRODUCTION_ROUTE.md",
+      "bytes": 588,
+      "sha256": "e3bc5ffb6c08e35da81c364715654b9e246191a6bc5d75e42e9a0e24f6b6eb48"
+    },
+    {
+      "path": "docs/STAGE_LINEAGE.md",
+      "bytes": 812,
+      "sha256": "e7ff4dd925baa583acb295c9843a01632461c1f0b700c9c76f92d12f2930f579"
+    },
+    {
+      "path": "handoff/CAT_KAOPU_CURRENT_FULL_HANDOFF_V440_2026-09-15.zip",
+      "bytes": 33494417,
+      "sha256": "29acd78c1fb2bf49d4432e92422eb270b8378f01e4a33211d674af7be38cf4fa"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V438_LIE_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 50570,
+      "sha256": "f26905d4c6afaeff0b37c7411e859bbaa5d4fa6918a19c2e484550a53ba327ba"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V438_SIT_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 53641,
+      "sha256": "a19077a99288f2496bbce683df8235688dc152ffa7b494ae4781178e79c363d3"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V438_V440_RETROSPECTIVE_QA_2026-09-15.json",
+      "bytes": 8346,
+      "sha256": "bc4851a8a3249b3802d449694af536f16062cfadc937a7ff7f3403b09eeee265"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V439_LIE_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 54062,
+      "sha256": "c40a18d7584d9f017762284099303ca8595e8774072e676069f387520796decf"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V439_SIT_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 56817,
+      "sha256": "ebbd3b82b20fada68b8ebed14dc8392b560a97ef3294060e8aa2224d16ea643e"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V439_V440_POSITION_REGRESSION_2026-09-15.json",
+      "bytes": 1219,
+      "sha256": "63d5620ab4e13956aebcd6a7bbfd15f88f57e857f2a98d66fcb7fb307fa904c7"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_ALERT_HEAD_2026-09-15.png",
+      "bytes": 260839,
+      "sha256": "1e7758f9622dcf92e62a534cc800fa22f08f38d9e55a23b88471940795d3a18d"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_BROWSER_RUNTIME_QA_2026-09-15.json",
+      "bytes": 19926,
+      "sha256": "0b42556d6d02d472a350d2dc78e80429e578b5a3fcb1d8633c86fb97cecd8583"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_BUILD_SUMMARY_2026-09-15.json",
+      "bytes": 6674,
+      "sha256": "dda52df07d4215cf144bbdbd20684ad98f420081595b173619d2b175cc30c6c2"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_EXPRESSION_TECHNICAL_QA_2026-09-15.json",
+      "bytes": 1626,
+      "sha256": "909b00fbaf9338f4f1a027b40c1cf46f0633b834af96da69a68e78d9b04d9a3a"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_FOCUS_LEFT_HEAD_2026-09-15.png",
+      "bytes": 207678,
+      "sha256": "b6ee90f0d7b81f1560b20744b0c15d87088871931ed503f38bc8ad1127211f7b"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_FOCUS_RIGHT_HEAD_2026-09-15.png",
+      "bytes": 207144,
+      "sha256": "c6e0ae062fab71f2a4ce70ace0cd002e0c6e6a89556a9bc57c804d8ec47c3590"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_FUR_DEBUG_SIDE_2026-09-15.png",
+      "bytes": 71782,
+      "sha256": "2c6cf6b9e6e3dacbd586db55b0042a2e1f82405cb029fefb3c38b2291aa6286e"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_FUR_OFF_SIDE_2026-09-15.png",
+      "bytes": 62745,
+      "sha256": "6f7f3b42353f2f1fdc64eede5b1915ad85f001fd957fb27e368ed3b1f506fd1a"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_FUR_ON_SIDE_2026-09-15.png",
+      "bytes": 80144,
+      "sha256": "b3f179bbed350a8319091c8bb3e3b127d9852dfd59fe6ab5c623e8462246f4a8"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_LIE_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 79333,
+      "sha256": "0d75c7f3eec6e08f565e48b804a8c606cfa355d559152ca83021fe35da66f65a"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_MOBILE_390x844_2026-09-15.png",
+      "bytes": 73422,
+      "sha256": "ef6efb48a39258382abb4ef85464ae79e57da67c834953042ebba72c4387d40d"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_MOBILE_QA_2026-09-15.json",
+      "bytes": 1436,
+      "sha256": "917270d1369ff04c0094aa8c78da0e5510a30568848b39caad3d7a3fb0d990c5"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_SIT_HOLD_QUARTER_2026-09-15.png",
+      "bytes": 84415,
+      "sha256": "85c1fc9dfad3506d2cabbdf284120ee01a63889236a28b12bafb7534ceb99eb4"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_STAND_QUARTER_2026-09-15.png",
+      "bytes": 87486,
+      "sha256": "f52cc58417fe98a7d3c5027f3dc5206e24a7be88221346418e8318ac634403f5"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V440_TECHNICAL_QA_2026-09-15.json",
+      "bytes": 1335,
+      "sha256": "2dd2399a8df44fea8c0dde73419b2e61a5e934cdc1fd87c47f446919c652c521"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_BROWSER_RUNTIME_QA_2026-09-15.json",
+      "bytes": 12799,
+      "sha256": "23d08e0ee17e9565bd9d76a4d465296462dab1b2a1b53148a11c2089f6a23018"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_CLOSED_FRONT_2026-09-15.png",
+      "bytes": 169124,
+      "sha256": "208facec2f8378d57ed9d787a0d9b456f39954e68359d1f03456c1e7c659493f"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_CLOSED_LEFT_2026-09-15.png",
+      "bytes": 191713,
+      "sha256": "7399eccd41009c22ddf08ba019117d292f2c1677930da2388650210810c3f159"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_CLOSED_QUARTER_2026-09-15.png",
+      "bytes": 276557,
+      "sha256": "15bca52f8fc398e22beaeeb6f5a2a92c4bc230ebcc7950269623d7be4ede718b"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_HALF_BLINK_FRONT_2026-09-15.png",
+      "bytes": 169781,
+      "sha256": "f3ca469d352152b8d18becc3a80e606ab381fed6b8d60518fc6c3e1c8baeac16"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_HALF_BLINK_QUARTER_2026-09-15.png",
+      "bytes": 277006,
+      "sha256": "6d51e3c0ef5b3c94455840aefe1e48543d623833217129fd2a98169e89a12cbe"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_EYE_OPEN_FRONT_2026-09-15.png",
+      "bytes": 170467,
+      "sha256": "76e67ac8a28058c18f2b1702a3ef64cf9dd149db42623c3e5115c85de6175bfc"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_MOBILE_390x844_2026-09-15.png",
+      "bytes": 85333,
+      "sha256": "ee87c2e741c80d8baf01edac84eda4807b29d80dac57c2132cae7ebc102abd7d"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V441_TECHNICAL_QA_2026-09-15.json",
+      "bytes": 1080,
+      "sha256": "468be0f2ffb5bbed1ae872a39e6897fd063229ef5309fbc2ce25762031aa08ca"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_BROWSER_RUNTIME_QA_2026-09-16.json",
+      "bytes": 23176,
+      "sha256": "06306cdc260888dc3251aba0040f937857e6c1ba07c20c277bbac2a5e31e2d62"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYELID_GEOMETRY_DEBUG_FRONT_2026-09-16.png",
+      "bytes": 172699,
+      "sha256": "776815ebbabc4b0eeec79c629ad0dd262ac453be38f08e123861c3bf6d37e1b6"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYELID_THICK_FRONT_2026-09-16.png",
+      "bytes": 172403,
+      "sha256": "8343c5d6aa04f9e215c1fb8dff238370a01435160542eccaa0da85f125c3b674"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYELID_THIN_FRONT_2026-09-16.png",
+      "bytes": 172379,
+      "sha256": "c57be5267ccfb0403811c2f8c7f7ca67f4289b3e8e2a6c08d5ab6ed39d3ec809"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_CLOSED_FRONT_2026-09-16.png",
+      "bytes": 171687,
+      "sha256": "7ac17abf42d11723a67a5893ca669bde7e206bcec88e539d07ba0a72f8c1bec6"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_CLOSED_LEFT_2026-09-16.png",
+      "bytes": 194207,
+      "sha256": "162a9bd7259d3eaf9bf119289eb7c160b492212bcc3a6ebef8489b0dfbae2148"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_CLOSED_QUARTER_2026-09-16.png",
+      "bytes": 279397,
+      "sha256": "8d36fc3c37bb886ec50927acd3af8d26b56a2b4b6341e365c09c51403a45bf25"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_HALF_BLINK_FRONT_2026-09-16.png",
+      "bytes": 172357,
+      "sha256": "5414bf510306302b6e224a6e26dc65ff78a55d13af26e43dd36556450de2ea83"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_HALF_BLINK_QUARTER_2026-09-16.png",
+      "bytes": 280054,
+      "sha256": "5bf7b24b6a87b7bad6c06983827cf991499a7358b2f5c4c92e18a292221ac898"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_OPEN_FRONT_2026-09-16.png",
+      "bytes": 173046,
+      "sha256": "666ed69900cf8d231967c9efb0cd318b17424d34f0ef817d605d107cf4007f37"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_EYE_OPEN_QUARTER_2026-09-16.png",
+      "bytes": 280674,
+      "sha256": "33596ae41ebf061fb92f780861040eb1fe044d91c50cf0a8956d1572ee0b9827"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_MOBILE_390x844_2026-09-16.png",
+      "bytes": 88808,
+      "sha256": "b38adedb27078f828e1850528d917d6f218709990379ac5f6b6c8a2721cbf75a"
+    },
+    {
+      "path": "qa/CAT_KAOPU_V442_TECHNICAL_QA_2026-09-16.json",
+      "bytes": 1316,
+      "sha256": "a0f1afd648009851e51c35e6f7f76b0b31cc9d67398162e47a836d00b63b2470"
+    },
+    {
+      "path": "runtime/CAT_KAOPU_V440_EAR_WEIGHT_AUDIT_2026-09-15.json",
+      "bytes": 4989,
+      "sha256": "15822999a73b0757148460ac7d22bed7695b166521321f2bb52d71c26b6c950d"
+    },
+    {
+      "path": "runtime/cat_v440.bin",
+      "bytes": 225044,
+      "sha256": "518aed4758033b2f3b40e6242976a8bb7779a4d70a9f2dba8461c56ac5cee846"
+    },
+    {
+      "path": "tools/bootstrap/v442/archive.part01.b64",
+      "bytes": 5812,
+      "sha256": "2d0df5ecbfc3e8d3a2c55fbec82158f704843d45be7402c84e6014bb3fb56bcb"
+    },
+    {
+      "path": "tools/bootstrap/v442/archive.part02.b64",
+      "bytes": 5811,
+      "sha256": "7044d66c8881afba9b8de8f659c33a294bb316c65592bb168b77cc490de06311"
+    },
+    {
+      "path": "tools/bootstrap/v442/archive.part03.b64",
+      "bytes": 5811,
+      "sha256": "339eb61c13df208102538b389c185c09b0cdb21f6d049f1a6461464f4796e2fa"
+    },
+    {
+      "path": "tools/bootstrap/v442/archive.part04.b64",
+      "bytes": 5811,
+      "sha256": "8ca4715521ee43792ab8df75cc62ab600394386b86b1e5676ee1ac3c9f6d3f99"
+    },
+    {
+      "path": "tools/bootstrap_cat_v442_sources.py",
+      "bytes": 1828,
+      "sha256": "46301ca00917306a5f51a6bbf1bcf5a7aba564f307ff4fe8b191d67e7459024f"
+    },
+    {
+      "path": "tools/build_cat_v440_eye_ear_short_fur.py",
+      "bytes": 33221,
+      "sha256": "73c8ac34f0558f2c4499199e3069c8a9f659700ca75a6f484f6f8781254b53f4"
+    },
+    {
+      "path": "tools/build_cat_v440_eye_ear_short_fur_original.py",
+      "bytes": 33138,
+      "sha256": "7a39033ae82c4a3c830a0670b271633792f69507ad067ad8b199c183dbfb6940"
+    },
+    {
+      "path": "tools/build_cat_v441_eyelid_cornea.py",
+      "bytes": 33418,
+      "sha256": "441291e06bf3ed6c494783bacdde35a634442d4d7a7a41c5bc52bb385742ad90"
+    },
+    {
+      "path": "tools/build_cat_v442_geometric_eyelid.py",
+      "bytes": 41125,
+      "sha256": "267f923aed5cf3f8b7cb7dd2ca0de0f4ac68148352352535c67686b9637173bb"
+    },
+    {
+      "path": "tools/capture_cat_v441_browser_qa.mjs",
+      "bytes": 8297,
+      "sha256": "e6beed93c5b236781cb97293273fa7fa7d81343cfa53d9c338909696fe5174d9"
+    },
+    {
+      "path": "tools/capture_cat_v442_browser_qa.mjs",
+      "bytes": 10378,
+      "sha256": "e1ee28029a2e751aeca38bc61db30d110c7914186bed9eb5b073c5d165c1e43e"
+    },
+    {
+      "path": "tools/cat_v441_patch.js",
+      "bytes": 19715,
+      "sha256": "1e589478d90f894d32b97601071a9fe48e96c69687c32019ea92df16dd162914"
+    },
+    {
+      "path": "tools/patch_cat_v441_builder_full_close.py",
+      "bytes": 3472,
+      "sha256": "d564cc8f12ab9878d4ba25b7707163f37cf6e18a39f68f27c547778b10da0d08"
+    },
+    {
+      "path": "tools/patch_cat_v442_aperture_integration.py",
+      "bytes": 3888,
+      "sha256": "9bcb1a48fde8af9473226186f7d45bf3222464b622fe8dc98bba3ca96f224452"
+    },
+    {
+      "path": "tools/patch_cat_v442_canthus_surface.py",
+      "bytes": 2526,
+      "sha256": "99a20c4a3ad4afcd8b8786287a3d6ff2ce63aee6d1565b3488f9e8b19830dfd4"
+    },
+    {
+      "path": "tools/patch_cat_v442_closed_lid_profile.py",
+      "bytes": 2371,
+      "sha256": "74a248154f019f554d1c3c1fd4f363c71d47da19a58d6c326a029cdadbea3078"
+    },
+    {
+      "path": "tools/patch_cat_v442_closed_seam.py",
+      "bytes": 2696,
+      "sha256": "3bfe03236b1d9a7d18a271da45b32d0fc847db059e2f5c49683e8a5cd15a72a5"
+    },
+    {
+      "path": "tools/patch_cat_v442_globe_occlusion.py",
+      "bytes": 3079,
+      "sha256": "9c34263d381e0129c0e0084f832074a0d53bb6b5c7049a38de5fb9b6dd2de2ea"
+    },
+    {
+      "path": "tools/patch_cat_v442_head_surface_fit.py",
+      "bytes": 8097,
+      "sha256": "309e12b847a3cdc0c335123d2b2cf0603676ed75af910b97e787dbd21a2bf364"
+    },
+    {
+      "path": "tools/patch_cat_v442_lid_face_integration.py",
+      "bytes": 4163,
+      "sha256": "aacf5adcd80083f0ea0ff713cad837b68b7213cd9541b38b5fec5616a28e845f"
+    },
+    {
+      "path": "tools/patch_cat_v442_orbital_fit.py",
+      "bytes": 2125,
+      "sha256": "9a99222fb1b302a74cd79823aa51aa5810cbac8a9658d91740202bf99d64d15e"
+    },
+    {
+      "path": "tools/verify_cat_kaopu_module.py",
+      "bytes": 4186,
+      "sha256": "b22121744bd99b13217202ad7f25ebb13172578ce9d5551988109d78e8675975"
+    },
+    {
+      "path": "tools/verify_cat_v442_module.py",
+      "bytes": 5409,
+      "sha256": "178fa718bb1ad00bb7fe47b10d15df0eb02695906035056404a225f0a8c83feb"
+    },
+    {
+      "path": "workbench/CAT_KAOPU_CURRENT.html",
+      "bytes": 506221,
+      "sha256": "473dffb8fb81090f19a2e064f321d5176afab9fd1257a34e8db77ffc14780c99"
+    }
+  ]
+}
