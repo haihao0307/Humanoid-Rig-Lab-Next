@@ -1,0 +1,59 @@
+name: Life Motion Environment R01 Contract Tests
+
+on:
+  push:
+    branches:
+      - experiment/life-motion-environment-r01-20261025
+    paths:
+      - 'experiments/life-motion-environment-r01/**'
+      - '.github/workflows/life-motion-environment-r01.yml'
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'experiments/life-motion-environment-r01/**'
+      - '.github/workflows/life-motion-environment-r01.yml'
+
+concurrency:
+  group: life-motion-environment-r01-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  contract-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax-check isolated routine
+        run: |
+          node --check experiments/life-motion-environment-r01/routine-engine.mjs
+          node --check experiments/life-motion-environment-r01/motion-control-demo.js
+          node --check experiments/life-motion-environment-r01/routine-engine.test.mjs
+          node --check experiments/life-motion-environment-r01/motion-trace-audit.mjs
+          node --check experiments/life-motion-environment-r01/motion-trace-audit.test.mjs
+          node --check experiments/life-motion-environment-r01/real-controller-environment-soak.test.mjs
+          node --check experiments/life-motion-environment-r01/vendor/controller.mjs
+          node --check experiments/life-motion-environment-r01/vendor/full-body.mjs
+          node --check experiments/life-motion-environment-r01/controller-proportion-timestep-sweep.test.mjs
+          node --check experiments/life-motion-environment-r01/controller-turn-sequence-sweep.test.mjs
+          node --check experiments/life-motion-environment-r01/world-obstacle-sweep-grid.test.mjs
+      - name: Run long-horizon contract soak
+        run: |
+          node experiments/life-motion-environment-r01/routine-engine.test.mjs
+          node experiments/life-motion-environment-r01/motion-trace-audit.test.mjs
+          node experiments/life-motion-environment-r01/real-controller-environment-soak.test.mjs
+          node experiments/life-motion-environment-r01/controller-proportion-timestep-sweep.test.mjs
+          node experiments/life-motion-environment-r01/controller-turn-sequence-sweep.test.mjs
+          node experiments/life-motion-environment-r01/world-obstacle-sweep-grid.test.mjs
+          # Read-only regression probes against the existing character motion core.
+          node tools/test-motion-phase-continuity.mjs
+          node tools/test-motion-support-continuity.mjs
+          node tools/test-motion-transition-range.mjs
+          node tools/test-motion-skin-attachment.mjs
+          node tools/test-release-motion.mjs
