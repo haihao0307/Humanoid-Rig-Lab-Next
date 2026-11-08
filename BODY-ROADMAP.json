@@ -1,0 +1,206 @@
+{
+  "schema": "body-fixed-roadmap/1",
+  "reviewedDate": "2026-10-28",
+  "basis": "用户要求核查身体既有效果、参数、动作和人体生成平台实际可用性，并精简无使用价值的旧任务。",
+  "review": "docs/EXECUTION-ROUTE-HISTORY-THROUGH-R31.md",
+  "currentProductVersion": "R41",
+  "currentMainTask": "P2",
+  "currentSubtask": "P2.4",
+  "mainTasksAccepted": 0,
+  "projectComplete": false,
+  "acceptanceTolerance": null,
+  "scope": "BODY ONLY",
+  "policy": [
+    "保留 P1～P5 原编号；按实际外观、可调参数、动作、存档和平台联动确定顺序。",
+    "以当前人物为身体基准，不把原数据表面分析、一比一对照、来源独立逐区重写或中性校准设为平台使用前置条件。",
+    "参考与来源历史如实保留；既有人物档案、身体参数和独立头部数据不因路线精简删除。",
+    "人物继续以函数直接求交显示，不生成人物三角面；身体范围与独立头部项目保持。",
+    "检查实际可操作三维页面与常用状态；不抢用户鼠标，不批量截图。",
+    "缓存、资源和设备优化以实际性能需求推进，不把独立研究排在可用功能之前。"
+  ],
+  "tasks": [
+    {
+      "id": "P1",
+      "title": "体型、整体形态与身体比例",
+      "status": "partial_not_accepted",
+      "doneWhen": "常用体型可调整和回退；胸肩、腰腹、骨盆与支撑比例在实际使用中自然，已测范围明确。",
+      "existing": "以当前人物为身体基准；已有体型、局部控制及可回退档案。胸肩、腰腹和骨盆的视觉质量及骨软关系仍可按实际需要继续改善。",
+      "subtasks": [
+        {
+          "id": "P1.1",
+          "title": "当前躯干形体与参数检查",
+          "status": "partial_not_accepted",
+          "scope": "以当前人物为基准检查胸肩、腰腹、骨盆及可调参数。",
+          "doneWhen": "正常距离和多角度观察效果可用，参数调整保持自然且可回退。",
+          "latestEvidence": "工作页支持年龄、性别及六项已有体型与 117 项局部控制；婴幼儿至老年的代表状态已通过三维页面检查，最终形体效果仍待用户观察。",
+          "stillNeeds": "按用户实际观察继续改善局部形体和参数响应；无需重新开展原数据表面验收。"
+        },
+        {
+          "id": "P1.2",
+          "title": "体型档与当前人物回退",
+          "status": "partial_not_accepted",
+          "doneWhen": "保留当前人物和存档，可按实际需要保存与恢复体型；中性校准不是使用平台的前置条件。",
+          "latestEvidence": "完整人物档案往返、恢复原人物和拒绝不支持状态已在工作页检查。",
+          "stillNeeds": "继续核实真实使用中的体型档、恢复和不支持状态；不以中性校准研究阻塞平台。"
+        },
+        {
+          "id": "P1.3",
+          "title": "支撑比例与肌肉/脂肪响应分离",
+          "status": "partial_not_accepted",
+          "doneWhen": "明确支撑与软组织的控制关系，尽量使胖瘦调整自然并兼容旧档。",
+          "latestEvidence": "来源派生 A 驱动连续体型与关节已在限定样本核对。",
+          "stillNeeds": "支撑与软组织仍有耦合，可结合实际体型调整继续改善。"
+        },
+        {
+          "id": "P1.4",
+          "title": "胸肩、腰腹与骨盆大体积和转折",
+          "status": "partial_not_accepted",
+          "doneWhen": "胸肩、腰腹和骨盆在常用角度与体型变化下保持自然。",
+          "stillNeeds": "按当前三维效果和用户反馈继续调整，无需等待原数据一比一对照。"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "轮廓、连接与动作变形",
+      "status": "partial_not_accepted",
+      "doneWhen": "肩髋、肘膝腕踝、手足在正常距离无突兀接痕、尖折或异常鼓瘪；轴向和限位明确，只对已测动作及组合作结论。",
+      "existing": "R41 保留原动作库和编辑器，新增 A/B 关节体积保护、平地接触、接地行走和五类胶囊避让。",
+      "subtasks": [
+        {
+          "id": "P2.edge",
+          "title": "人体轮廓锯齿和显示采样",
+          "status": "partial_not_accepted",
+          "doneWhen": "正常距离、缩放、旋转和常用体型动作下的轮廓锯齿明显减轻，参数、档案和交互保留；实际效果等待用户观察。",
+          "latestEvidence": "R37 在连续播放中旋转画面的后台检查见 qa/animation-r37/motion-lifecycle.json；实际效果仍待用户观察。",
+          "stillNeeds": "用户在实际三维页检查常用角度；更多设备、极端形态及动作组合尚未逐一覆盖。"
+        },
+        {
+          "id": "P2.1",
+          "title": "肩腋和髋部连接",
+          "status": "not_accepted"
+        },
+        {
+          "id": "P2.2",
+          "title": "肘膝腕踝轴向、限位和体积",
+          "status": "partial_not_accepted",
+          "latestEvidence": "R41 新增可调、限幅、随身体尺度变化的关节体积修正；保留 B 姿态修正及旧档关节层，深屈曲胖瘦与儿童比例已抽样检查。",
+          "stillNeeds": "深屈曲贴合处完整软组织挤压、褶皱和更多姿势外形仍需改善。"
+        },
+        {
+          "id": "P2.3",
+          "title": "手足细节与约定动作组合",
+          "status": "not_accepted",
+          "latestEvidence": "当前 A、B 手指关节支持双手开合；手足已有的七对局部控制集中在工作页，旧档专用手足隐式细节尚未适配。"
+        },
+        {
+          "id": "P2.4",
+          "title": "姿势编辑、连续动作与骨架支持",
+          "status": "partial_not_accepted",
+          "stillNeeds": "完整软组织接触、复杂地形、跳跑转弯、全身表面及任意场景碰撞未实现；五类胶囊避让不代表完整物理系统。",
+          "latestEvidence": "R41 两套骨架平地行走、支撑脚平放、暂停转普通姿势、完整档案和皮肤保留已检查；胖瘦和儿童比例的函数边界、接地及保守范围有数值记录。"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "身体函数、参数与人物档案",
+      "status": "not_accepted",
+      "doneWhen": "身体保持函数求交，常用体型和局部参数可用，实际已有的调整与完整档案能够兼容；不以来源独立或逐区替换为前置门槛。",
+      "existing": "当前函数化表面和动态颈口已接入工作页，保留历史来源与已实现参数；继续按视觉质量和实际调整需求改进。",
+      "execution": "按平台需要补齐实际生效的参数、旧档效果和兼容性；不为替换来源而重写现有表面。",
+      "subtasks": [
+        {
+          "id": "P3.1",
+          "title": "躯干函数与变量",
+          "status": "partial_not_accepted",
+          "latestEvidence": "现有连续体型、局部控制和动态颈口已接入工作页。",
+          "stillNeeds": "针对实际视觉与控制反馈完善躯干函数和参数。"
+        },
+        {
+          "id": "P3.2",
+          "title": "四肢、关节与手足函数",
+          "status": "partial_not_accepted",
+          "latestEvidence": "四肢、手足的来源分区及 A 驱动关节已经参与连续形体和动作。",
+          "stillNeeds": "完善实际四肢、关节、手足外观和可调动作。"
+        },
+        {
+          "id": "P3.3",
+          "title": "参数生效与既有人物档案兼容",
+          "status": "partial_not_accepted",
+          "latestEvidence": "年龄和性别连续控制可用；真实 R20 档案的躯干、肩背、四肢体积及关节修正已应用，人物档案和头部字段保留。",
+          "stillNeeds": "旧档手指和脚部局部细节仍需适配；旧特殊法线按实际视觉需要评估，其他未支持人物组合仍待处理。"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "皮肤、显示和实际性能",
+      "status": "partial_not_accepted",
+      "doneWhen": "常用体型和姿势下的皮肤、细节、光照和调节可用；按实际设备需求保证加载和交互。",
+      "existing": "R40 保留现有皮肤效果，增加皮肤样式导入导出、质感选项和动作中调节；已验证复用皮肤数据及阴影检查，其他设备和组合仍需检查。",
+      "subtasks": [
+        {
+          "id": "P4.1",
+          "title": "按实际需要优化加载、缓存与更新",
+          "status": "partial_not_accepted",
+          "stillNeeds": "继续结合真实设备检查加载、显存和播放速度；本轮没有证明所有动作均加速。",
+          "latestEvidence": "固定和可动人物复用重新校验的皮肤字段，可动页面直接计算当前人物一次；两盏阴影可合并检查。实际播放与切换耗时、波动和实验结果见 qa/skin-r40。"
+        },
+        {
+          "id": "P4.2",
+          "title": "体型与姿势变化后的完整皮肤效果",
+          "status": "partial_not_accepted",
+          "stillNeeds": "由用户观察实际外观；更多体型、动作、设备及完整物理体积散射尚未完成。",
+          "latestEvidence": "22 项皮肤控制可显示数值并在动作中调整，样式可独立导入、导出和恢复；A、B 骨架及档案检查见 qa/skin-r40。"
+        },
+        {
+          "id": "P4.3",
+          "title": "按目标设备和场景验证",
+          "status": "not_accepted",
+          "stillNeeds": "按实际部署和使用需求检查不同设备及场景；具体性能瓶颈出现时再优化。"
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "头身接口、附件与平台整合",
+      "status": "partial_not_accepted",
+      "doneWhen": "与独立头部项目完成共同坐标、颈口和材质衔接，附件跟随及完整人物存档联调；不越界修改独立头部项目。",
+      "existing": "已有头侧边界、完整档案与 A/B 身体关节跟随参考；独立头部、附件和总平台尚未实际接通。",
+      "subtasks": [
+        {
+          "id": "P5.1",
+          "title": "头身接口与任意头侧提供方",
+          "status": "partial_not_accepted",
+          "latestEvidence": "身体侧暴露颈、头的关节变换及现有动态颈口数据；独立头部尚未连接。",
+          "stillNeeds": "与独立头部项目联调颈口、坐标、材质及动作。"
+        },
+        {
+          "id": "P5.2",
+          "title": "附件、坐标与跟随",
+          "status": "partial_not_accepted",
+          "latestEvidence": "身体侧暴露随动作更新的躯干、手腕、足部等关节变换，不生成人物附件。",
+          "stillNeeds": "实现真实附件加载、跟随和视觉联调。"
+        },
+        {
+          "id": "P5.3",
+          "title": "完整存档和总平台联调",
+          "status": "partial_not_accepted",
+          "stillNeeds": "对接实际头部和附件后联调整个人物存档与平台。"
+        }
+      ]
+    }
+  ],
+  "acceptanceMeaning": "mainTasksAccepted 是五个大类的整体验收数，不是已实现功能数量。",
+  "productPriorities": [
+    "P4.2",
+    "P3.3",
+    "P2.4",
+    "P1/P2",
+    "P5",
+    "P4.1/P4.3"
+  ],
+  "priorityChange": "沿用既定 P1～P5 编号；本轮按用户要求处理 P4 皮肤和实际性能。",
+  "capabilityReview": "docs/SURFACE-R40.md"
+}
